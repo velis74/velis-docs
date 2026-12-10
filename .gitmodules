@@ -66,3 +66,7 @@
 	path = libs/adorm
 	url = https://github.com/velis74/adorm
 	ignore = untracked
+[submodule "libs/dynamicforms/filtering"]
+	path = libs/dynamicforms/filtering
+	url = https://github.com/dynamicforms/filtering
+	ignore = untracked

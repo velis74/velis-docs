@@ -69,6 +69,14 @@
       "description": "Connects the built-in strings of the DynamicForms Vue libraries to the application's translation function: vue-i18n, i18next or any t()."
     },
     {
+      "name": "filtering",
+      "type": "dist",
+      "group": "dynamicforms",
+      "submodule": "libs/dynamicforms/filtering",
+      "distOutput": "docs/.vitepress/dist",
+      "docsWorkspace": "docs"
+    },
+    {
       "name": "configurable-redlock",
       "type": "readme",
       "submodule": "libs/configurable-redlock",
