@@ -17,6 +17,11 @@ features:
              validation, layout, and field types out of the box.
     link: /dynamicforms/vue-forms/
     linkText: Read docs
+  - title: fastapi-viewsets
+    details: Django REST Framework–style viewsets for FastAPI, Celery and Vue/TypeScript. Full-stack
+             ViewSet library with Python mixins for FastAPI on the backend and TypeScript bindings for Vue.
+    link: /dynamicforms/fastapi-viewsets/
+    linkText: Read docs
   - title: vuetify-inputs
     details: Visual input components for DynamicForms built on Vuetify. Provides a rich set of field types
              including text, select, date, file upload, rich text editor, and more.
@@ -32,11 +37,6 @@ features:
              the container width, from a single table line to a multi-line card. Virtual scrolling, sorting,
              filtering, row selection and custom cell renderers.
     link: /dynamicforms/vue-grid/
-    linkText: Read docs
-  - title: fastapi-viewsets
-    details: Django REST Framework–style viewsets for FastAPI, Celery and Vue/TypeScript. Full-stack
-             ViewSet library with Python mixins for FastAPI on the backend and TypeScript bindings for Vue.
-    link: /dynamicforms/fastapi-viewsets/
     linkText: Read docs
   - title: translatable
     details: Translatable strings for the DynamicForms libraries. Each library declares English defaults; the
@@ -62,9 +62,9 @@ renders it, validates it, and handles submission for you.
 | Package | Description | Docs |
 | --- | --- | --- |
 | [vue-forms](/dynamicforms/vue-forms/) | Core form rendering and validation | [Docs](/dynamicforms/vue-forms/) |
+| [fastapi-viewsets](/dynamicforms/fastapi-viewsets/) | Full-stack viewsets for FastAPI and Vue/TypeScript | [Docs](/dynamicforms/fastapi-viewsets/) |
 | [vuetify-inputs](/dynamicforms/vuetify-inputs/) | Vuetify-based visual input components | [Docs](/dynamicforms/vuetify-inputs/) |
 | [vuetify-modal-form-kit](/dynamicforms/vuetify-modal-form-kit/) | Programmatic dialog & modal form management | [Docs](/dynamicforms/vuetify-modal-form-kit/) |
 | [vue-grid](/dynamicforms/vue-grid/) | Vue 3 data grid with responsive row layouts and virtual scrolling | [Docs](/dynamicforms/vue-grid/) |
-| [fastapi-viewsets](/dynamicforms/fastapi-viewsets/) | Full-stack viewsets for FastAPI and Vue/TypeScript | [Docs](/dynamicforms/fastapi-viewsets/) |
 | [translatable](/dynamicforms/translatable) | Connects the libraries' built-in strings to the application's translations | [Docs](/dynamicforms/translatable) |
 | [filtering](/dynamicforms/filtering/) | Search text to JSON filter, descriptions and executors (memory, Django, adorm, fastapi-viewsets) | [Docs](/dynamicforms/filtering/) |
