@@ -168,7 +168,7 @@
           "name": "privacy",
           "readme": "app/src/main/assets/privacy.md",
           "title": "Velis Auto Brightness privacy policy",
-          "description": "How the Android app Velis Auto Brightness processes personal data: sensor and camera readings stay on the device; purchases, crash reports and backup go through Google."
+          "description": "How the Android app Velis Auto Brightness processes personal data: sensor and camera readings stay on the device; purchases, the Google Play Billing Library's logs, crash reports and backup go through Google."
         },
         {
           "name": "terms",
