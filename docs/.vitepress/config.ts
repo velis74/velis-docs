@@ -104,6 +104,8 @@ export default defineConfig({
             { text: 'Overview', link: '/vab/' },
             { text: 'Manual', link: '/vab/manual' },
             { text: 'Changelog', link: '/vab/changelog' },
+            { text: 'Privacy policy', link: '/vab/privacy' },
+            { text: 'Terms of service', link: '/vab/terms' },
           ],
         },
       ],
