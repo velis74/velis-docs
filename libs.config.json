@@ -163,6 +163,18 @@
             "file": "app/build.gradle",
             "pattern": "versionName \"([^\"]+)\""
           }
+        },
+        {
+          "name": "privacy",
+          "readme": "app/src/main/assets/privacy.md",
+          "title": "Velis Auto Brightness privacy policy",
+          "description": "How the Android app Velis Auto Brightness processes personal data: sensor and camera readings stay on the device; purchases, the Google Play Billing Library's logs, crash reports and backup go through Google."
+        },
+        {
+          "name": "terms",
+          "readme": "app/src/main/assets/terms.md",
+          "title": "Velis Auto Brightness terms of service",
+          "description": "Terms of service of the Android app Velis Auto Brightness: licence, free and paid features, purchases through Google Play, consumer rights."
         }
       ]
     }

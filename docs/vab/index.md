@@ -17,4 +17,6 @@ the paid Tasker/widget add-on in the app's **In-app store**.
 
 - [Manual](/vab/manual) — every screen and setting, sensors and calibration, Superdim, Tasker and the widget
 - [Changelog](/vab/changelog) — what changed in each release, including the version in development
+- [Privacy policy](/vab/privacy) — how the app processes personal data
+- [Terms of service](/vab/terms) — licence, purchases through Google Play and consumer rights
 - [Get it on Google Play](https://play.google.com/store/apps/details?id=com.velis.auto.brightness)
